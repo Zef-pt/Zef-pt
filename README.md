@@ -170,7 +170,7 @@ beyond the main directory, smaller thematic shelves hold recurring motifs and vi
 <!-- replace # with your actual urls -->
 <table>
   <tr>
-    <td align="center"><a href="#"><b>strawpage</b></a></td>
+    <td align="center"><a href="zefpage.straw.page"><b>zef's strawpage</b></a></td>
     <td align="center"><a href="https://edmondx.atabook.org/"><b>zef's guestbook</b></a></td>
   </tr>
 </table>
@@ -185,5 +185,5 @@ beyond the main directory, smaller thematic shelves hold recurring motifs and vi
 
 </div>
 
-*the strawpage one still not done yet! kinda busy...💤*
+
 
