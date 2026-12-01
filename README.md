@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- replace the link below with your top image url -->
-<img src="pony-town-Zef-lie-padded-4x.png" alt="top header visual" width="260" />
+<img src="pony-town-Zef-lie-shadow-padded-4x.png" alt="top header visual" width="290" />
 
 <br><br>
 
