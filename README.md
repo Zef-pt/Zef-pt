@@ -172,6 +172,8 @@ beyond the main directory, smaller thematic shelves hold recurring motifs and vi
   <tr>
     <td align="center"><a href="https://zefpage.straw.page"><b>zef's strawpage</b></a></td>
     <td align="center"><a href="https://edmondx.atabook.org/"><b>zef's guestbook</b></a></td>
+    <td align="center"><a href="https://colormytree.me/2026/01M8VHZED9DHNJXBG3H2X1D8FV"><b>zef's colormytree</b></a></td>
+    <td align="center"><a href="https://userstyles.org/user-profile/4291367"><b>zef's stylish</b></a></td>
   </tr>
 </table>
 
@@ -180,10 +182,22 @@ beyond the main directory, smaller thematic shelves hold recurring motifs and vi
 <br>
 
 <div align="center">
+  <h3>try this song!</h3>
+  <a href="https://www.youtube.com/watch?v=Sbk7hSstNpg">
+    <img src="https://youtube.com" alt="Watch the Song" />
+  </a>
+</div>
+
+<div align="center">
 
 *congrats for reaching the end! come back for a longer readme!*
 
 </div>
+
+
+
+
+
 
 
 
