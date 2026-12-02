@@ -179,15 +179,6 @@ beyond the main directory, smaller thematic shelves hold recurring motifs and vi
 
 </div>
 
-<br>
-
-<div align="center">
-  <h3>try this song!</h3>
-  <a href="https://www.youtube.com/watch?v=Sbk7hSstNpg">
-    <img src="https://youtube.com" alt="Watch the Song" />
-  </a>
-</div>
-
 <div align="center">
 
 *congrats for reaching the end! come back for a longer readme!*
