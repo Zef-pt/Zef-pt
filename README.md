@@ -185,6 +185,9 @@ beyond the main directory, smaller thematic shelves hold recurring motifs and vi
 
 </div>
 
+<p align="center">
+  <img src="https://your-image-url-here.png" alt="Alt text" width="400">
+</p>
 
 
 
