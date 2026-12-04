@@ -161,7 +161,6 @@ beyond the main directory, smaller thematic shelves hold recurring motifs and vi
 >
 > #### closing reminder
 > * *"there is no deadline for a personal archive—add a little whenever inspiration visits, and let the rest wait until tomorrow."*
-> * *"thank you for stopping by and spending a quiet minute here—come back anytime you need a calm place to rest your eyes."*
 
 <br>
 
@@ -181,7 +180,7 @@ beyond the main directory, smaller thematic shelves hold recurring motifs and vi
 
 <div align="center">
 
-*congrats for reaching the end! come back for a longer readme!*
+*congrats for reaching the end! come back for a longer readme! or just watching me getting petted!*
 
 </div>
 
